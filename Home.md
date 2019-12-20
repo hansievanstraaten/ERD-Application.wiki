@@ -18,7 +18,7 @@ The Application are ideal for small to larger size databases, and I tested it on
 
 This desktop application is developed in C# using WPF, .Net Framework 4.7.
 Upgrades and changes will be periodic, and without notice. 
-The Msi Build will changes after each stable version.
+The Msi Build will change after each stable version.
 
 Happy Huntings
 Hope you can use this application to your own benefit.
