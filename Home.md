@@ -12,6 +12,8 @@ Only table that are on a canvas are active, and are updated during Reverse and F
 File Scripting is available for C#, but I would love to add more languages, if you would like a language implementation to feel free to ask or download the source and add the functionality yourself. I would however like if you share your changes once it is tested and correct. Scripting is a bit tricky and I will provide a document as soon as posable on this matter.
 Current development only supports MS SQL, and as with the scripting languages, I would like to extend this, though this will be a bit trickier and some specialist assistance in the database arena would be appreciated.
 
+Virtual relations allow for relations to be created without any database constraint. These types of relations are only visible on the canvas and will not be deployed to your database. Thus, you can create relations on your ERD and don’t need to worry about database performance on larger database models where data IO is of more importance than relational management.
+
 The Application are ideal for small to larger size databases, and I tested it on a database consisting of about 900 tables. Tends to be a bit slow on some functions such as database comparisons, but in general performance was good.
 
 This desktop application is developed in C# using WPF, .Net Framework 4.7.
