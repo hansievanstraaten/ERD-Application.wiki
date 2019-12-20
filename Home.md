@@ -20,6 +20,6 @@ This desktop application is developed in C# using WPF, .Net Framework 4.7.
 Upgrades and changes will be periodic, and without notice. 
 The Msi Build will change after each stable version.
 
-Happy Huntings
+Happy Huntings,
 Hope you can use this application to your own benefit.
 
