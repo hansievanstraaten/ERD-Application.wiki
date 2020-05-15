@@ -1,6 +1,7 @@
 <meta name="google-site-verification" content="uO0KIXcA0ryHEfgwWVi7QrXMM0WQfqpXSs_DtX34bgc" />
 Welcome to ViSo-Nice ERD Application.
 
+
 The Application was developed as part of a necessity to have a visual representation on a database and managing database entities as part of the representation.
 
 Support for multiple databases, without the necessity to create a new instance of the ERD Model. Alternative database connections are not required to provide a password that makes this application ideal for deployment to production environments where the production database is not available for development.
