@@ -1,5 +1,5 @@
 <meta name="google-site-verification" content="38kYglhbxjlpieXktL1PYbHf0OWmXSAeWUHgsBjtmn0" />
-Welcome to ViSo-Nice ERD Application..<BR/><BR/>
+Welcome to ViSo-Nice ERD Application.<BR/><BR/>
 
 The Application was developed as part of a necessity to have a visual representation on a database and managing database entities as part of the representation.
 
