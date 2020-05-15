@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="uO0KIXcA0ryHEfgwWVi7QrXMM0WQfqpXSs_DtX34bgc" />
 Welcome to ViSo-Nice ERD Application.
 
 The Application was developed as part of a necessity to have a visual representation on a database and managing database entities as part of the representation.
