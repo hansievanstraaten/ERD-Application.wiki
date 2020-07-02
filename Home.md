@@ -2,7 +2,8 @@
 Welcome to ViSo-Nice ERD Application.<BR/><BR/>
 
 <a style="color:#0000FF" href="https://raw.githubusercontent.com/hansievanstraaten/ERD-Application/master/ERD%20Msi/ViSo.Viewer.msi" download="ViSo.Viewer.msi">Download Application</a>
-<BR/>
+
+
 The Application was developed as part of a necessity to have a visual representation on a database and managing database entities as part of the representation.
 
 Support for multiple databases, without the necessity to create a new instance of the ERD Model. Alternative database connections are not required to provide a password that makes this application ideal for deployment to production environments where the production database is not available for development.
