@@ -156,6 +156,8 @@ This provides a report builder for old school reports, with separate headers and
 
 The source code have a working Report API to illustrate how reports can be accessed for integration with your current system.
 
+Note: The reporting solution requires a database and currently supports SQLite, MS SQL and Postgres
+
 ## Technology
 
 
