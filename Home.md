@@ -107,7 +107,7 @@ Scripting has its complexities, and I intend to provide additional technical doc
 
 
 
-Current development supports Microsoft SQL Server.
+Current development supports Microsoft SQL Server and Postgres.
 
 
 
@@ -131,7 +131,7 @@ This is particularly useful when working with larger database structures where l
 
 
 
-Virtual relationships provide the flexibility to document and visualise database relationships without introducing additional database-level constraints or potentially affecting data operations.
+Virtual relationships provide the flexibility to document and visualize database relationships without introducing additional database-level constraints or potentially affecting data operations.
 
 
 
@@ -146,6 +146,15 @@ ViSo-Nice ERD is designed to accommodate both small and larger database structur
 During testing, the application was used against a database containing approximately 900 tables. Although certain operations, particularly database comparisons, can become slower with larger models, overall performance has been encouraging.
 
 
+## Git
+Git support provides a manner for teams to share ERD models. Where Locking attempts to prevent developers from editing the same canvas at the same time by having the project in a shared folder, Git, on the other hand, depends on file merging to ensure model integrity. 
+
+Both techniques can be tested, and where File locking is a simple solution, Git provides a more complex but trusted mythology.
+
+## Report Builder
+This provides a report builder for old school reports, with separate headers and footers to make it easier on maintenance tasks such as changing company logo's and contact information.
+
+The source code have a working Report API to illustrate how reports can be accessed for integration with your current system.
 
 ## Technology
 
