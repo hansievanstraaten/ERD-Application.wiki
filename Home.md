@@ -8,6 +8,9 @@
 
 <a href="https://github.com/hansievanstraaten/ERD-Application/blob/master/ERD%20Msi%20.Net%2010/ViSo.Viewer.msi" download="ViSo.Viewer.msi">**Download ViSo-Nice ERD Application (MSI)**
 
+<a href="https://github.com/hansievanstraaten/ERD-Application/raw/refs/heads/master/ERD%20Msi%20.Net%2010/ViSo.Viewer.msi" download="ViSo.Viewer.msi">
+    <strong>Download ViSo-Nice ERD Application (MSI)</strong>
+</a>
 
 
 ## About the Application
